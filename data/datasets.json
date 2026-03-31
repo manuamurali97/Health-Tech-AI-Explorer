@@ -1,0 +1,43 @@
+[
+  {
+    "id": "mimic_icu",
+    "name": "MIMIC-III ICU Dataset",
+    "description": "De-identified critical care database with detailed clinical data from ICU stays.",
+    "source": "MIT Laboratory for Computational Physiology",
+    "domain_id": "cardiology",
+    "url": "https://mimic.physionet.org/"
+  },
+  {
+    "id": "chexpert",
+    "name": "CheXpert Chest X-ray",
+    "description": "Large dataset of chest radiographs labeled for 14 observations.",
+    "source": "Stanford ML Group",
+    "domain_id": "radiology",
+    "url": "https://stanfordmlgroup.github.io/competitions/chexpert/"
+  },
+  {
+    "id": "seer_cancer",
+    "name": "SEER Cancer Registry",
+    "description": "US cancer incidence and survival data from population-based cancer registries.",
+    "source": "NCI SEER Program",
+    "domain_id": "oncology",
+    "url": "https://seer.cancer.gov/"
+  },
+  {
+    "id": "phq9_clinic",
+    "name": "Outpatient PHQ-9 Scores",
+    "description": "Anonymized patient-level depression screening scores with visit metadata.",
+    "source": "Synthetic EHR export",
+    "domain_id": "mental_health",
+    "url": "https://example.org/phq9"
+  },
+  {
+    "id": "primary_care_appointments",
+    "name": "Primary Care Appointments",
+    "description": "Visit-level appointment and no-show dataset for primary care clinics.",
+    "source": "Synthetic scheduling system export",
+    "domain_id": "primary_care",
+    "url": "https://example.org/primary-care-appointments"
+  }
+]
+

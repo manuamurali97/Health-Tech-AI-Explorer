@@ -1,0 +1,167 @@
+[
+  {
+    "id": "mimic-iv",
+    "name": "MIMIC-IV",
+    "description": "De-identified critical care EHR dataset with demographics, vitals, labs, procedures, medications, and outcomes.",
+    "source": "PhysioNet",
+    "domain_id": "clinical_ai",
+    "url": "https://physionet.org/content/mimiciv/"
+  },
+  {
+    "id": "eicu-crd",
+    "name": "eICU Collaborative Research Database",
+    "description": "Multi-center intensive care database with high-granularity physiological data and clinical variables.",
+    "source": "PhysioNet",
+    "domain_id": "clinical_ai",
+    "url": "https://physionet.org/content/eicu-crd/"
+  },
+  {
+    "id": "mimic-iii",
+    "name": "MIMIC-III",
+    "description": "Earlier version of the MIMIC critical care database widely used for benchmarking clinical prediction models.",
+    "source": "PhysioNet",
+    "domain_id": "clinical_ai",
+    "url": "https://physionet.org/content/mimiciii/"
+  },
+  {
+    "id": "omop-cdm-examples",
+    "name": "OMOP CDM Example Datasets",
+    "description": "Example observational health data mapped to the OMOP common data model, used for outcomes and safety studies.",
+    "source": "OHDSI",
+    "domain_id": "clinical_ai",
+    "url": "https://www.ohdsi.org/data-standardization/the-common-data-model/"
+  },
+
+  {
+    "id": "camelyon16",
+    "name": "CAMELYON16",
+    "description": "Whole-slide lymph node histopathology images for detecting metastases in breast cancer.",
+    "source": "CAMELYON Challenge",
+    "domain_id": "digital_pathology",
+    "url": "https://camelyon16.grand-challenge.org/"
+  },
+  {
+    "id": "camelyon17",
+    "name": "CAMELYON17",
+    "description": "Extended CAMELYON dataset with more whole-slide images and detailed annotations for metastasis detection.",
+    "source": "CAMELYON Challenge",
+    "domain_id": "digital_pathology",
+    "url": "https://camelyon17.grand-challenge.org/"
+  },
+  {
+    "id": "breakhis",
+    "name": "BreakHis",
+    "description": "Breast cancer histopathological images for benign versus malignant tumor classification.",
+    "source": "P&D Lab, Federal University of Parana",
+    "domain_id": "digital_pathology",
+    "url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+  },
+  {
+    "id": "tcga-pathology",
+    "name": "TCGA Digital Pathology Collection",
+    "description": "Whole-slide pathology images from The Cancer Genome Atlas across multiple cancer types.",
+    "source": "TCGA / NCI",
+    "domain_id": "digital_pathology",
+    "url": "https://portal.gdc.cancer.gov/"
+  },
+
+  {
+    "id": "chestxray14",
+    "name": "ChestX-ray14",
+    "description": "Large-scale chest X-ray dataset with 14 disease labels curated from NIH Clinical Center.",
+    "source": "NIH",
+    "domain_id": "medical_imaging",
+    "url": "https://nihcc.app.box.com/v/ChestXray-NIHCC"
+  },
+  {
+    "id": "rsna-pneumonia",
+    "name": "RSNA Pneumonia Detection Challenge",
+    "description": "Chest radiographs with bounding boxes for pneumonia detection, released for the RSNA Kaggle challenge.",
+    "source": "RSNA",
+    "domain_id": "medical_imaging",
+    "url": "https://www.kaggle.com/c/rsna-pneumonia-detection-challenge"
+  },
+  {
+    "id": "brats",
+    "name": "BraTS",
+    "description": "Multimodal brain tumor MRI scans with expert segmentations for glioma segmentation and survival prediction.",
+    "source": "BraTS Challenge",
+    "domain_id": "medical_imaging",
+    "url": "https://www.med.upenn.edu/cbica/brats2020/data.html"
+  },
+  {
+    "id": "chexpert",
+    "name": "CheXpert",
+    "description": "Expert-labeled chest radiographs for multi-label classification and uncertainty-aware evaluation.",
+    "source": "Stanford ML Group",
+    "domain_id": "medical_imaging",
+    "url": "https://stanfordmlgroup.github.io/competitions/chexpert/"
+  },
+
+  {
+    "id": "chembl",
+    "name": "ChEMBL",
+    "description": "Curated database of bioactive molecules with drug-like properties and bioactivity measurements.",
+    "source": "EMBL-EBI",
+    "domain_id": "drug_discovery",
+    "url": "https://www.ebi.ac.uk/chembl/"
+  },
+  {
+    "id": "zinc",
+    "name": "ZINC Database",
+    "description": "Collection of commercially available compounds for virtual screening and molecular generation.",
+    "source": "UCSF",
+    "domain_id": "drug_discovery",
+    "url": "https://zinc.docking.org/"
+  },
+  {
+    "id": "bindingdb",
+    "name": "BindingDB",
+    "description": "Public database of measured binding affinities for protein–ligand interactions.",
+    "source": "BindingDB",
+    "domain_id": "drug_discovery",
+    "url": "https://www.bindingdb.org/"
+  },
+  {
+    "id": "moleculenet",
+    "name": "MoleculeNet Benchmarks",
+    "description": "Benchmark collection of molecular property prediction datasets for evaluating drug discovery models.",
+    "source": "MoleculeNet",
+    "domain_id": "drug_discovery",
+    "url": "http://moleculenet.org/"
+  },
+
+  {
+    "id": "pubchem-bioassay",
+    "name": "PubChem BioAssay",
+    "description": "Large collection of high-throughput screening assay results for chemical substances.",
+    "source": "NCBI",
+    "domain_id": "lab_automation",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/"
+  },
+  {
+    "id": "jgi-hts",
+    "name": "High-throughput Screening Datasets (JGI examples)",
+    "description": "Example high-throughput screening data used for automated assay analysis and hit calling.",
+    "source": "Various HTS repositories",
+    "domain_id": "lab_automation",
+    "url": "https://jgi.doe.gov/data-and-tools/"
+  },
+  {
+    "id": "l1000-cmap",
+    "name": "Connectivity Map (L1000)",
+    "description": "High-throughput gene expression profiles used for perturbation screening and mechanism-of-action studies.",
+    "source": "Broad Institute",
+    "domain_id": "lab_automation",
+    "url": "https://clue.io/data"
+  },
+  {
+    "id": "robo-turk",
+    "name": "RoboTurk Robotic Manipulation Datasets",
+    "description": "Crowdsourced demonstrations for robotic manipulation tasks used in learning-from-demonstration research.",
+    "source": "RoboTurk",
+    "domain_id": "lab_automation",
+    "url": "https://roboturk.stanford.edu/datasets"
+  }
+]
+
